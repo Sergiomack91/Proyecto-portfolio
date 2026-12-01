@@ -171,9 +171,13 @@ body::before {
 }
 
 .certification-badge {
-    width: clamp(110px, 16vw, 160px);
+    width: clamp(72px, 8vw, 96px);
     height: auto;
     flex: 0 0 auto;
+}
+
+.certification-education {
+    margin-top: 25px;
 }
 
 .certification-details {
@@ -546,7 +550,7 @@ body::before {
     }
 
     .certification-badge {
-        width: 128px;
+        width: 80px;
     }
 
     .social-links {
