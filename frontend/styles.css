@@ -164,6 +164,30 @@ body::before {
     color: var(--accent-primary);
 }
 
+.certification-content {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+}
+
+.certification-badge {
+    width: clamp(110px, 16vw, 160px);
+    height: auto;
+    flex: 0 0 auto;
+}
+
+.certification-details {
+    min-width: 0;
+}
+
+.certification-details .job-title {
+    line-height: 1.4;
+}
+
+.certification-link {
+    margin-top: 8px;
+}
+
 /* Trabajos y Educación (Con línea de tiempo simulada) */
 .job, .edu { 
     margin-bottom: 25px; 
@@ -514,6 +538,15 @@ body::before {
 
     .section-card h3 {
         font-size: 19px;
+    }
+
+    .certification-content {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .certification-badge {
+        width: 128px;
     }
 
     .social-links {
